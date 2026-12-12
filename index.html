@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Banner Vault</title>
+<meta name="claude:search" content="A late-90s GeoCities-style gallery page showing sixty web banners and thirty 88x31 buttons in three sets. Visitors scroll a starfield page with a marquee, fake hit counter and rainbow dividers, toggle 2x pixel zoom, and copy an img tag for any graphic. Also known as a link-me page, banner exchange or old web button wall.">
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#ffffcc;--link:#66ffff;--hot:#ff66ff;--panel:#000033}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000022 url(img/bg.png);color:var(--ink);font:16px/1.5 "Comic Sans MS","Comic Neue",cursive;overflow-x:clip}
+a{color:var(--link)}a:visited{color:#cc99ff}
+img{image-rendering:pixelated;max-width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}marquee{display:none}}
+</style></head>
+<body id="top">
+<style>
+.wrap{max-width:560px;margin:0 auto;padding:12px 10px 40px;text-align:center}
+.hdr{display:block;margin:6px auto 0}
+marquee{font:20px/1.4 VT323,monospace;color:#00ff00;background:#000;border:2px inset #666;margin:8px 0;padding:2px 0}
+.bar{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;align-items:center;font-size:15px;margin:10px 0}
+.ctr{font:18px VT323,monospace;background:#000;color:#0f0;border:2px inset #888;padding:0 6px;letter-spacing:2px}
+.zoom{font:inherit;font-size:14px;background:#c0c0c0;color:#000;border:2px outset #fff;padding:6px 12px;min-height:44px;cursor:pointer}
+.zoom:active{border-style:inset}
+nav{font-size:15px;margin:6px 0 4px}nav a{margin:0 6px;white-space:nowrap}
+.new{color:#ff0;font-weight:700;animation:blink 1s steps(1) infinite}@keyframes blink{50%{visibility:hidden}}
+</style>
+<div class="wrap">
+<img class="hdr" src="img/header.png" width="500" height="91" alt="The Banner Vault">
+<marquee scrollamount="4">*** welcome 2 the banner vault!!! *** all graphics FREE 2 use *** plz do NOT hotlink, save 2 ur own server *** sign my guestbook (it is broken) ***</marquee>
+<div class="bar"><span>u r visitor #</span><span class="ctr">0004417</span><button type="button" class="zoom" id="zoom" aria-pressed="false">zoom: 1x</button></div>
+<nav><span class="new">NEW!</span> <a href="#s4">Fresh Batch</a> | <a href="#s3">Recovered Files</a> | <a href="#s2">The Shiny Set</a></nav>
+<img class="hr" src="img/hr.png" width="500" height="6" alt="">
+</div>
+<style>
+section{max-width:560px;margin:0 auto;padding:0 10px;text-align:center}
+h2{font:700 34px/1.05 "Times New Roman",Times,serif;font-style:italic;color:var(--hot);text-shadow:2px 2px 0 #000,0 0 6px #f0f;margin:22px 0 4px}
+h3{font:22px VT323,monospace;color:#00ffff;background:#000066;border:1px solid #3399ff;margin:22px 0 10px;padding:2px 0}
+h3 small{color:#9999ff;font-size:18px}
+.blurb{margin:0 0 6px;font-size:15px;color:#ccccff}
+.stack{display:flex;flex-direction:column;align-items:center;gap:16px}
+.grid88{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px 8px;justify-items:center}
+figure{margin:0;max-width:100%;overflow-x:auto}
+figure img{display:block;margin:0 auto}
+figcaption{font-size:13px;line-height:1.3;margin-top:4px;color:#ffffcc}
+figcaption i{color:#9999cc;font-style:normal;font-family:VT323,monospace;font-size:15px}
+.btn figcaption{max-width:130px}
+.grab{font:12px VT323,monospace;font-size:15px;background:#c0c0c0;color:#000;border:2px outset #fff;padding:2px 8px;margin-left:4px;min-height:30px;cursor:pointer}
+.btn .grab{display:block;margin:4px auto 0}
+.grab:focus-visible,.zoom:focus-visible{outline:2px dashed #ff0;outline-offset:2px}
+.grab.ok{background:#00cc00;color:#fff}
+.top{font-size:14px;margin:18px 0 10px}
+.hr{display:block;margin:0 auto 8px}
+body.z2 .wrap,body.z2 section{max-width:1080px}
+body.z2 figure img{width:calc(var(--w)*2px);max-width:none}
+</style>
+
+<section id="s4">
+<h2>Fresh Batch</h2>
+<p class="blurb">brand new. still warm from the modem.</p>
+<h3>standard banners <small>(500×91)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s4/01_princess_500x91.png" width="500" height="91" alt="Princess Sparkle&#x27;s Castle" loading="lazy"><figcaption><b>Princess Sparkle&#x27;s Castle</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/01_princess_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Princess Sparkle&amp;#x27;s Castle&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/02_aliens_500x91.png" width="500" height="91" alt="Alien Abduction Survivors" loading="lazy"><figcaption><b>Alien Abduction Survivors</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/02_aliens_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Alien Abduction Survivors&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/03_fishing_500x91.png" width="500" height="91" alt="Bob&#x27;s Fishing Hole" loading="lazy"><figcaption><b>Bob&#x27;s Fishing Hole</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/03_fishing_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Bob&amp;#x27;s Fishing Hole&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/04_mullet_500x91.png" width="500" height="91" alt="Mullet Appreciation Society" loading="lazy"><figcaption><b>Mullet Appreciation Society</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/04_mullet_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Mullet Appreciation Society&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/05_horoscope_500x91.png" width="500" height="91" alt="Free Online Horoscopes" loading="lazy"><figcaption><b>Free Online Horoscopes</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/05_horoscope_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Free Online Horoscopes&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/06_ninja_500x91.png" width="500" height="91" alt="Ninja Fortress" loading="lazy"><figcaption><b>Ninja Fortress</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/06_ninja_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Ninja Fortress&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/07_cheats_500x91.png" width="500" height="91" alt="Cheat Codes Central" loading="lazy"><figcaption><b>Cheat Codes Central</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/07_cheats_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Cheat Codes Central&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/08_grandma_500x91.png" width="500" height="91" alt="Grandma&#x27;s Recipe Box" loading="lazy"><figcaption><b>Grandma&#x27;s Recipe Box</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/08_grandma_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Grandma&amp;#x27;s Recipe Box&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/09_bigfoot_500x91.png" width="500" height="91" alt="Bigfoot Research Center" loading="lazy"><figcaption><b>Bigfoot Research Center</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/09_bigfoot_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Bigfoot Research Center&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/10_petgrave_500x91.png" width="500" height="91" alt="Virtual Pet Graveyard" loading="lazy"><figcaption><b>Virtual Pet Graveyard</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/10_petgrave_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Virtual Pet Graveyard&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>skinny banners <small>(480×60)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s4/11_dialup_480x60.png" width="480" height="60" alt="Dial-Up Survivors Club" loading="lazy"><figcaption><b>Dial-Up Survivors Club</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/11_dialup_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Dial-Up Survivors Club&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/12_catring_480x60.png" width="480" height="60" alt="Purrfect Cat Webring" loading="lazy"><figcaption><b>Purrfect Cat Webring</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/12_catring_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Purrfect Cat Webring&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/13_refsheet_480x60.png" width="480" height="60" alt="Sparky&#x27;s Ref Sheet" loading="lazy"><figcaption><b>Sparky&#x27;s Ref Sheet</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/13_refsheet_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Sparky&amp;#x27;s Ref Sheet&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/14_petition_480x60.png" width="480" height="60" alt="Sign The Petition" loading="lazy"><figcaption><b>Sign The Petition</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/14_petition_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Sign The Petition&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/15_ram_480x60.png" width="480" height="60" alt="Download More RAM" loading="lazy"><figcaption><b>Download More RAM</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/15_ram_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Download More RAM&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>BIG banners <small>(500×168)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s4/16_unicorn_500x168.png" width="500" height="168" alt="Mystic Unicorn Grove" loading="lazy"><figcaption><b>Mystic Unicorn Grove</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/16_unicorn_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Mystic Unicorn Grove&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/17_skate_500x168.png" width="500" height="168" alt="SK8R ZONE" loading="lazy"><figcaption><b>SK8R ZONE</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/17_skate_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;SK8R ZONE&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/18_doll_500x168.png" width="500" height="168" alt="Haunted Doll Adoption" loading="lazy"><figcaption><b>Haunted Doll Adoption</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/18_doll_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Haunted Doll Adoption&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/19_furart_500x168.png" width="500" height="168" alt="Furry Fan Art Gallery" loading="lazy"><figcaption><b>Furry Fan Art Gallery</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/19_furart_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Furry Fan Art Gallery&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s4/20_404_500x168.png" width="500" height="168" alt="404 Not Found" loading="lazy"><figcaption><b>404 Not Found</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/20_404_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;404 Not Found&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>88x31 buttons <small>(88×31)</small></h3>
+<div class="grid88">
+<figure class="btn"><img src="img/s4/01_56k_88x31.png" width="88" height="31" alt="56K Warning" loading="lazy"><figcaption><b>56K Warning</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/01_56k_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;56K Warning&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/02_link2me_88x31.png" width="88" height="31" alt="Link 2 Me" loading="lazy"><figcaption><b>Link 2 Me</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/02_link2me_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Link 2 Me&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/03_midi_88x31.png" width="88" height="31" alt="MIDI On" loading="lazy"><figcaption><b>MIDI On</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/03_midi_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;MIDI On&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/04_human_88x31.png" width="88" height="31" alt="R U Human?" loading="lazy"><figcaption><b>R U Human?</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/04_human_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;R U Human?&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/05_dragon_88x31.png" width="88" height="31" alt="Adopt A Dragon" loading="lazy"><figcaption><b>Adopt A Dragon</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/05_dragon_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Adopt A Dragon&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/06_coffee_88x31.png" width="88" height="31" alt="Coffee Powered" loading="lazy"><figcaption><b>Coffee Powered</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/06_coffee_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Coffee Powered&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/07_wolfpack_88x31.png" width="88" height="31" alt="Wolf Pack 4eva" loading="lazy"><figcaption><b>Wolf Pack 4eva</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/07_wolfpack_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Wolf Pack 4eva&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/08_page2of1_88x31.png" width="88" height="31" alt="Page 2 Of 1" loading="lazy"><figcaption><b>Page 2 Of 1</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/08_page2of1_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Page 2 Of 1&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/09_rightclick_88x31.png" width="88" height="31" alt="Right Click Disabled" loading="lazy"><figcaption><b>Right Click Disabled</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/09_rightclick_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Right Click Disabled&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s4/10_gbook_88x31.png" width="88" height="31" alt="Sign My Gbook" loading="lazy"><figcaption><b>Sign My Gbook</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s4/10_gbook_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Sign My Gbook&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<p class="top"><a href="#top">^ back 2 top ^</a></p>
+<img class="hr" src="img/hr.png" width="500" height="6" alt="">
+</section>
+
+<section id="s3">
+<h2>Recovered Files</h2>
+<p class="blurb">pulled off a dead 4GB hard drive. some of them did not survive.</p>
+<h3>standard banners <small>(500×91)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s3/01_darkangel_500x91.png" width="500" height="91" alt="xXx_DaRk_AnGeL_xXx" loading="lazy"><figcaption><b>xXx_DaRk_AnGeL_xXx</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/01_darkangel_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;xXx_DaRk_AnGeL_xXx&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/02_welcome_500x91.png" width="500" height="91" alt="Welcome To My Web Page" loading="lazy"><figcaption><b>Welcome To My Web Page</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/02_welcome_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Welcome To My Web Page&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/03_dolphin_500x91.png" width="500" height="91" alt="Dolphin Dreams" loading="lazy"><figcaption><b>Dolphin Dreams</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/03_dolphin_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Dolphin Dreams&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/04_wolf_500x91.png" width="500" height="91" alt="Wolf Spirit Lodge" loading="lazy"><figcaption><b>Wolf Spirit Lodge</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/04_wolf_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Wolf Spirit Lodge&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/05_pets_500x91.png" width="500" height="91" alt="My Pets Page" loading="lazy"><figcaption><b>My Pets Page</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/05_pets_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;My Pets Page&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/06_radical_500x91.png" width="500" height="91" alt="Totally Radical Zone" loading="lazy"><figcaption><b>Totally Radical Zone</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/06_radical_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Totally Radical Zone&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/07_funnypics_500x91.png" width="500" height="91" alt="Teh Funny Pics Archive" loading="lazy"><figcaption><b>Teh Funny Pics Archive</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/07_funnypics_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Teh Funny Pics Archive&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/08_awards_500x91.png" width="500" height="91" alt="Awards I Have Won" loading="lazy"><figcaption><b>Awards I Have Won</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/08_awards_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Awards I Have Won&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/09_penpals_500x91.png" width="500" height="91" alt="Pen Pals Wanted" loading="lazy"><figcaption><b>Pen Pals Wanted</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/09_penpals_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Pen Pals Wanted&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/10_y2k_500x91.png" width="500" height="91" alt="Y2K Survival Guide" loading="lazy"><figcaption><b>Y2K Survival Guide</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/10_y2k_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Y2K Survival Guide&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>skinny banners <small>(480×60)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s3/11_smileys_480x60.png" width="480" height="60" alt="Free Smileys" loading="lazy"><figcaption><b>Free Smileys</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/11_smileys_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Free Smileys&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/12_bestviewed_480x60.png" width="480" height="60" alt="Best Viewed At 800x600" loading="lazy"><figcaption><b>Best Viewed At 800x600</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/12_bestviewed_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Best Viewed At 800x600&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/13_themes_480x60.png" width="480" height="60" alt="Desktop Themes" loading="lazy"><figcaption><b>Desktop Themes</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/13_themes_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Desktop Themes&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/14_antihomework_480x60.png" width="480" height="60" alt="Anti-Homework League" loading="lazy"><figcaption><b>Anti-Homework League</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/14_antihomework_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Anti-Homework League&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/15_fursuit_480x60.png" width="480" height="60" alt="Fursuit Fund" loading="lazy"><figcaption><b>Fursuit Fund</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/15_fursuit_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Fursuit Fund&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>BIG banners <small>(500×168)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s3/16_gothicrose_500x168.png" width="500" height="168" alt="Gothic Rose Poetry" loading="lazy"><figcaption><b>Gothic Rose Poetry</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/16_gothicrose_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Gothic Rose Poetry&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/17_space_500x168.png" width="500" height="168" alt="Space Cadets Club" loading="lazy"><figcaption><b>Space Cadets Club</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/17_space_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Space Cadets Club&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/18_dragon_500x168.png" width="500" height="168" alt="The Dragon&#x27;s Lair" loading="lazy"><figcaption><b>The Dragon&#x27;s Lair</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/18_dragon_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;The Dragon&amp;#x27;s Lair&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/19_reunion_500x168.png" width="500" height="168" alt="Family Reunion &#x27;98" loading="lazy"><figcaption><b>Family Reunion &#x27;98</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/19_reunion_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Family Reunion &amp;#x27;98&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s3/20_construction_500x168.png" width="500" height="168" alt="Under Construction" loading="lazy"><figcaption><b>Under Construction</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/20_construction_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Under Construction&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>88x31 buttons <small>(88×31)</small></h3>
+<div class="grid88">
+<figure class="btn"><img src="img/s3/01_freehp_88x31.png" width="88" height="31" alt="Free Homepage" loading="lazy"><figcaption><b>Free Homepage</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/01_freehp_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Free Homepage&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/02_webring_88x31.png" width="88" height="31" alt="I &lt;3 My Webring" loading="lazy"><figcaption><b>I &lt;3 My Webring</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/02_webring_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;I &amp;lt;3 My Webring&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/03_noframes_88x31.png" width="88" height="31" alt="No Frames!" loading="lazy"><figcaption><b>No Frames!</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/03_noframes_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;No Frames!&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/04_notepad_88x31.png" width="88" height="31" alt="Made W/ Notepad" loading="lazy"><figcaption><b>Made W/ Notepad</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/04_notepad_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Made W/ Notepad&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/05_y2k_88x31.png" width="88" height="31" alt="Y2K Survival Guide" loading="lazy"><figcaption><b>Y2K Survival Guide</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/05_y2k_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Y2K Survival Guide&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/06_smileys_88x31.png" width="88" height="31" alt="Free Smileys" loading="lazy"><figcaption><b>Free Smileys</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/06_smileys_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Free Smileys&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/07_furry_88x31.png" width="88" height="31" alt="Furry Power!!" loading="lazy"><figcaption><b>Furry Power!!</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/07_furry_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Furry Power!!&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/08_email_88x31.png" width="88" height="31" alt="E-Mail Me" loading="lazy"><figcaption><b>E-Mail Me</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/08_email_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;E-Mail Me&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/09_html_88x31.png" width="88" height="31" alt="HTML 3.2 (probably)" loading="lazy"><figcaption><b>HTML 3.2 (probably)</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/09_html_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;HTML 3.2 (probably)&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s3/10_eyes_88x31.png" width="88" height="31" alt="Best Viewed W/ Eyes" loading="lazy"><figcaption><b>Best Viewed W/ Eyes</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s3/10_eyes_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Best Viewed W/ Eyes&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<p class="top"><a href="#top">^ back 2 top ^</a></p>
+<img class="hr" src="img/hr.png" width="500" height="6" alt="">
+</section>
+
+<section id="s2">
+<h2>The Shiny Set</h2>
+<p class="blurb">the glossy fansite ones. extra sparkle, no extra charge.</p>
+<h3>standard banners <small>(500×91)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s2/01_brokenhearts_500x91.png" width="500" height="91" alt="Broken Hearts Club" loading="lazy"><figcaption><b>Broken Hearts Club</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/01_brokenhearts_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Broken Hearts Club&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/02_ghostpix_500x91.png" width="500" height="91" alt="GhostPix4Real" loading="lazy"><figcaption><b>GhostPix4Real</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/02_ghostpix_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;GhostPix4Real&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/03_halo_500x91.png" width="500" height="91" alt="Angel&#x27;s Halo Shrine" loading="lazy"><figcaption><b>Angel&#x27;s Halo Shrine</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/03_halo_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Angel&amp;#x27;s Halo Shrine&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/04_furry_500x91.png" width="500" height="91" alt="Proud To Be A Furry" loading="lazy"><figcaption><b>Proud To Be A Furry</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/04_furry_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Proud To Be A Furry&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/05_chillpill_500x91.png" width="500" height="91" alt="Chill Pill Club" loading="lazy"><figcaption><b>Chill Pill Club</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/05_chillpill_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Chill Pill Club&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/06_weboflinks_500x91.png" width="500" height="91" alt="Web of Links" loading="lazy"><figcaption><b>Web of Links</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/06_weboflinks_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Web of Links&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/07_moonchild_500x91.png" width="500" height="91" alt="Moonchild&#x27;s Dream Garden" loading="lazy"><figcaption><b>Moonchild&#x27;s Dream Garden</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/07_moonchild_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Moonchild&amp;#x27;s Dream Garden&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/08_tribal_500x91.png" width="500" height="91" alt="Free Tribal Flash" loading="lazy"><figcaption><b>Free Tribal Flash</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/08_tribal_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Free Tribal Flash&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/09_leet_500x91.png" width="500" height="91" alt="1337 H4X0R Z0NE" loading="lazy"><figcaption><b>1337 H4X0R Z0NE</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/09_leet_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;1337 H4X0R Z0NE&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/10_rpg_500x91.png" width="500" height="91" alt="Realm of Eldermoor RPG" loading="lazy"><figcaption><b>Realm of Eldermoor RPG</b> <i>500×91</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/10_rpg_500x91.png&quot; width=&quot;500&quot; height=&quot;91&quot; alt=&quot;Realm of Eldermoor RPG&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>skinny banners <small>(480×60)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s2/11_construction_480x60.png" width="480" height="60" alt="Under Construction" loading="lazy"><figcaption><b>Under Construction</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/11_construction_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Under Construction&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/12_vampire_480x60.png" width="480" height="60" alt="Vampyre Webring" loading="lazy"><figcaption><b>Vampyre Webring</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/12_vampire_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Vampyre Webring&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/13_kitty_480x60.png" width="480" height="60" alt="Starlight Kitty Club" loading="lazy"><figcaption><b>Starlight Kitty Club</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/13_kitty_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Starlight Kitty Club&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/14_midi_480x60.png" width="480" height="60" alt="MIDI Jukebox" loading="lazy"><figcaption><b>MIDI Jukebox</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/14_midi_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;MIDI Jukebox&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/15_guestbook_480x60.png" width="480" height="60" alt="Sign My Guestbook" loading="lazy"><figcaption><b>Sign My Guestbook</b> <i>480×60</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/15_guestbook_480x60.png&quot; width=&quot;480&quot; height=&quot;60&quot; alt=&quot;Sign My Guestbook&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>BIG banners <small>(500×168)</small></h3>
+<div class="stack">
+<figure class="ban"><img src="img/s2/16_silvermoon_500x168.png" width="500" height="168" alt="Silver Moon Sanctuary" loading="lazy"><figcaption><b>Silver Moon Sanctuary</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/16_silvermoon_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Silver Moon Sanctuary&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/17_ufo_500x168.png" width="500" height="168" alt="Strange Lights Over Our Town" loading="lazy"><figcaption><b>Strange Lights Over Our Town</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/17_ufo_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Strange Lights Over Our Town&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/18_fairyring_500x168.png" width="500" height="168" alt="The Fairy Ring" loading="lazy"><figcaption><b>The Fairy Ring</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/18_fairyring_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;The Fairy Ring&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/19_cyberangel_500x168.png" width="500" height="168" alt="Cyber Angel" loading="lazy"><figcaption><b>Cyber Angel</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/19_cyberangel_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;Cyber Angel&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="ban"><img src="img/s2/20_foxden_500x168.png" width="500" height="168" alt="The Fox Den" loading="lazy"><figcaption><b>The Fox Den</b> <i>500×168</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/20_foxden_500x168.png&quot; width=&quot;500&quot; height=&quot;168&quot; alt=&quot;The Fox Den&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<h3>88x31 buttons <small>(88×31)</small></h3>
+<div class="grid88">
+<figure class="btn"><img src="img/s2/01_heartbroken_88x31.png" width="88" height="31" alt="Heart Broken" loading="lazy"><figcaption><b>Heart Broken</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/01_heartbroken_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Heart Broken&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/02_chillpill_88x31.png" width="88" height="31" alt="Chill Pill Club" loading="lazy"><figcaption><b>Chill Pill Club</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/02_chillpill_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Chill Pill Club&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/03_furry_88x31.png" width="88" height="31" alt="Proud To Be A Furry" loading="lazy"><figcaption><b>Proud To Be A Furry</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/03_furry_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Proud To Be A Furry&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/04_nohotlink_88x31.png" width="88" height="31" alt="No Hotlink!" loading="lazy"><figcaption><b>No Hotlink!</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/04_nohotlink_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;No Hotlink!&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/05_boo_88x31.png" width="88" height="31" alt="Boo!! Got U" loading="lazy"><figcaption><b>Boo!! Got U</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/05_boo_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Boo!! Got U&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/06_linkme_88x31.png" width="88" height="31" alt="Link Me Plz" loading="lazy"><figcaption><b>Link Me Plz</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/06_linkme_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Link Me Plz&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/07_leet_88x31.png" width="88" height="31" alt="1337 H4X0R Z0NE" loading="lazy"><figcaption><b>1337 H4X0R Z0NE</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/07_leet_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;1337 H4X0R Z0NE&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/08_brainexe_88x31.png" width="88" height="31" alt="Brain.exe" loading="lazy"><figcaption><b>Brain.exe</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/08_brainexe_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Brain.exe&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/09_handcoded_88x31.png" width="88" height="31" alt="Hand Coded" loading="lazy"><figcaption><b>Hand Coded</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/09_handcoded_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Hand Coded&quot;&gt;">grab code</button></figcaption></figure>
+<figure class="btn"><img src="img/s2/10_3am_88x31.png" width="88" height="31" alt="Best Viewed @ 3AM" loading="lazy"><figcaption><b>Best Viewed @ 3AM</b> <i>88×31</i> <button type="button" class="grab" data-tag="&lt;img src=&quot;img/s2/10_3am_88x31.png&quot; width=&quot;88&quot; height=&quot;31&quot; alt=&quot;Best Viewed @ 3AM&quot;&gt;">grab code</button></figcaption></figure>
+</div>
+<p class="top"><a href="#top">^ back 2 top ^</a></p>
+<img class="hr" src="img/hr.png" width="500" height="6" alt="">
+</section>
+
+<style>
+footer{max-width:560px;margin:10px auto 0;padding:0 10px 40px;text-align:center;font-size:13px;color:#9999cc}
+</style>
+<footer><p>this page made w/ notepad &amp; pure determination<br>best viewed at 800x600 w/ 256 colors<br>&copy; 1999-2026 the banner vault &middot; all graphics original, made 4 this page</p></footer>
+<script>
+{
+  const figs = document.querySelectorAll('figure img');
+  figs.forEach(i => i.style.setProperty('--w', i.getAttribute('width')));
+  const z = document.getElementById('zoom');
+  z.addEventListener('click', () => {
+    const on = document.body.classList.toggle('z2');
+    z.textContent = 'zoom: ' + (on ? '2x' : '1x'); z.setAttribute('aria-pressed', on);
+  });
+  document.addEventListener('click', async e => {
+    const b = e.target.closest('.grab'); if (!b) return;
+    const tag = b.dataset.tag;
+    try { await navigator.clipboard.writeText(tag); b.textContent = 'copied!!'; }
+    catch (err) { b.textContent = 'cant copy :('; b.title = tag; }
+    b.classList.add('ok');
+    setTimeout(() => { b.textContent = 'grab code'; b.classList.remove('ok'); }, 1600);
+  });
+}
+</script>
+</body></html>
